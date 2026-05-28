@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Propinas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>  
+        <div class="contenedor">
+
+            
+            <h1>Calculadora de Propinas</h1>
+            <div class="total">
+                <label>Total de la cuenta</label>
+                <input type="number" id="total" placeholder="$">
+            </div>
+            <div class="contePorcentaje">
+                <div class="porcentaje">
+                    <label>Propina</label> 
+                </div>
+                <div class="porcentajes">
+                    <label>
+                        <input type="radio" name="porcentaje" value="10"> 10%
+                    </label>
+
+                    <label>
+                        <input type="radio" name="porcentaje" value="15"> 15%
+                    </label>
+
+                    <label>
+                        <input type="radio" name="porcentaje" value="20"> 20%
+                    </label>
+                </div>
+            </div>
+            <div class="contenPersonas">
+                <div class="persona">
+                    <label>Número de personas</label> 
+                </div>
+                <div class="numeroPersonas">
+                    <input type="number" id="personas" placeholder="#">
+                </div>
+            </div>
+            <div class="totales">
+                <div class="PropinaPersona">
+                    <p>Total propina</p>
+                    <h3 id="resultadoPersona"></h3>
+                </div>
+                <hr>
+                <div class="TotalPersona">
+                    <p>Total por persona</p>
+                    <h3 id="resultadoTotal"></h3>
+                </div>
+            </div>
+            
+            <div class="calcular">
+                <div class="boton">
+                    <button onclick="calcular()">Calcular</button>
+                </div>
+                <div class="restaurar">
+                    <button onclick="restaurar()">🔁</button>
+                </div>
+                
+            </div>
+
+    <script src="calculadorapropinas.js"></script>
+
+</body>
+</html>
